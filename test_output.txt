@@ -1,0 +1,185 @@
+================================================================================
+PRUEBA DEL SISTEMA DE VARIABLES CALCULADAS
+================================================================================
+
+1. DATOS DE ENTRADA (como vienen de la base de datos):
+
+CUENTA:
+  - Nombre: Juan
+  - Apellido Paterno: Pérez
+  - Apellido Materno: García
+  - Monto Pendiente: 12500.5
+  - Fecha Vencimiento: 2025-02-15 00:00:00
+
+PROYECTO:
+  - Nombre: H. Ayuntamiento de Guadalajara
+  - Municipio: Guadalajara
+  - Estado: Jalisco
+
+AGENTE:
+  - Nombre: Carlos
+  - Apellidos: Ramírez Sánchez
+
+================================================================================
+2. VARIABLES CALCULADAS AUTOMÁTICAMENTE:
+================================================================================
+
+VARIABLES COMPUESTAS (Combinación de múltiples campos):
+--------------------------------------------------------------------------------
+  NOMBRE_CONTRIBUYENTE: Juan Pérez García
+    -> Combina: nombre + apellido_paterno + apellido_materno
+
+  DIRECCION_CONTRIBUYENTE: Calle Juárez, No. 123, Col. Centro, C.P. 44100, Guadalajara, Jalisco
+    -> Combina: calle + numero + colonia + cp + ciudad + estado
+
+  NOMBRE_AGENTE: Carlos Ramírez Sánchez
+    -> Combina: nombre + apellidos
+
+  LUGAR_EXPEDICION: Guadalajara, Jalisco
+    -> Combina: municipio + estado
+
+
+VARIABLES FORMATEADAS:
+--------------------------------------------------------------------------------
+  MONTO_ORIGINAL: $10,000.00
+    -> Formatea: 10000.00 -> $10,000.00
+
+  MONTO_ACTUALIZADO: $12,500.50
+    -> Formatea: 12500.50 -> $12,500.50
+
+  MONTO_PENDIENTE: $12,500.50
+    -> Formatea: 12500.50 -> $12,500.50
+
+  FECHA_VENCIMIENTO: 15 de febrero de 2025
+    -> Formatea: 2025-02-15 -> 15 de febrero de 2025
+
+  FECHA_ACTUAL: 16 de octubre de 2025
+    -> Fecha del sistema formateada
+
+
+VARIABLES INDIVIDUALES:
+--------------------------------------------------------------------------------
+  NOMBRE: Juan
+  APELLIDO_PATERNO: Pérez
+  APELLIDO_MATERNO: García
+  FOLIO: 2025-001234
+  RFC_CONTRIBUYENTE: PEGJ850101ABC
+  TIPO_ADEUDO: Impuesto Predial
+
+VARIABLES DEL PROYECTO:
+--------------------------------------------------------------------------------
+  NOMBRE_MUNICIPIO: H. Ayuntamiento de Guadalajara
+  DIRECTOR_RESPONSABLE: Lic. María González López
+  RFC_MUNICIPIO: HAG850101XYZ
+  RAZON_SOCIAL: Honorable Ayuntamiento de Guadalajara
+
+VARIABLES DEL AGENTE:
+--------------------------------------------------------------------------------
+  NOMBRE_AGENTE: Carlos Ramírez Sánchez
+  CREDENCIAL_AGENTE: AG-2025-001
+  OFICIO_AGENTE: Notificador
+
+VARIABLES EXTRA (Personalizadas):
+--------------------------------------------------------------------------------
+  NUMERO_OFICIO: OF/2025/001234
+  FECHA_LIMITE_PAGO: 28 de febrero de 2025
+
+================================================================================
+3. EJEMPLO DE USO EN PLANTILLA HTML:
+================================================================================
+
+PLANTILLA HTML CON VARIABLES:
+--------------------------------------------------------------------------------
+
+<div style="padding: 20px;">
+    <h2>CITATORIO DE COBRANZA</h2>
+    <p>Oficio No. #NUMERO_OFICIO#</p>
+
+    <div style="margin: 20px 0;">
+        <strong>NOMBRE:</strong> #NOMBRE_CONTRIBUYENTE#<br>
+        <strong>RFC:</strong> #RFC_CONTRIBUYENTE#<br>
+        <strong>DIRECCIÓN:</strong> #DIRECCION_CONTRIBUYENTE#
+    </div>
+
+    <p>
+        Se le notifica que tiene un adeudo por concepto de #TIPO_ADEUDO#
+        con número de folio #FOLIO#.
+    </p>
+
+    <div style="background: #fff3cd; padding: 10px;">
+        <strong>MONTO ORIGINAL:</strong> #MONTO_ORIGINAL#<br>
+        <strong>MONTO ACTUALIZADO:</strong> #MONTO_ACTUALIZADO#<br>
+        <strong>TOTAL A PAGAR:</strong> #MONTO_PENDIENTE#
+    </div>
+
+    <p>
+        Favor de presentarse antes del #FECHA_LIMITE_PAGO#.
+    </p>
+
+    <p style="margin-top: 50px;">
+        <strong>ATENTAMENTE</strong><br>
+        <strong>#DIRECTOR_RESPONSABLE#</strong><br>
+        Director de Ingresos<br>
+        #NOMBRE_MUNICIPIO#
+    </p>
+
+    <p style="text-align: center; font-size: 10px; margin-top: 50px;">
+        #LUGAR_EXPEDICION#, #FECHA_ACTUAL#
+    </p>
+</div>
+
+
+================================================================================
+4. HTML PROCESADO (con variables reemplazadas):
+================================================================================
+
+<div style="padding: 20px;">
+    <h2>CITATORIO DE COBRANZA</h2>
+    <p>Oficio No. OF/2025/001234</p>
+
+    <div style="margin: 20px 0;">
+        <strong>NOMBRE:</strong> Juan Pérez García<br>
+        <strong>RFC:</strong> PEGJ850101ABC<br>
+        <strong>DIRECCIÓN:</strong> Calle Juárez, No. 123, Col. Centro, C.P. 44100, Guadalajara, Jalisco
+    </div>
+
+    <p>
+        Se le notifica que tiene un adeudo por concepto de Impuesto Predial
+        con número de folio 2025-001234.
+    </p>
+
+    <div style="background: #fff3cd; padding: 10px;">
+        <strong>MONTO ORIGINAL:</strong> $10,000.00<br>
+        <strong>MONTO ACTUALIZADO:</strong> $12,500.50<br>
+        <strong>TOTAL A PAGAR:</strong> $12,500.50
+    </div>
+
+    <p>
+        Favor de presentarse antes del 28 de febrero de 2025.
+    </p>
+
+    <p style="margin-top: 50px;">
+        <strong>ATENTAMENTE</strong><br>
+        <strong>Lic. María González López</strong><br>
+        Director de Ingresos<br>
+        H. Ayuntamiento de Guadalajara
+    </p>
+
+    <p style="text-align: center; font-size: 10px; margin-top: 50px;">
+        Guadalajara, Jalisco, 16 de octubre de 2025
+    </p>
+</div>
+
+
+================================================================================
+PRUEBA COMPLETADA EXITOSAMENTE
+================================================================================
+
+RESUMEN:
+  - Variables calculadas: 28
+  - Variables compuestas: 4 (NOMBRE_CONTRIBUYENTE, DIRECCION_CONTRIBUYENTE, NOMBRE_AGENTE, LUGAR_EXPEDICION)
+  - Variables formateadas: 4 (montos y fechas)
+  - Variables individuales: 20
+
+El sistema combina automáticamente campos separados en variables compuestas
+facilitando el uso en plantillas sin necesidad de concatenar manualmente.

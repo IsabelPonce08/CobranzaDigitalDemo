@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Integral de Cobranza Digital - Registro de Proyectos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .form-group label.required::after {
+            content: " *";
+            color: #e74c3c;
+        }
+
+        .form-group label.optional {
+            font-weight: 400;
+            color: #999;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-group input[type="file"] {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .optional-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .optional-section h3 {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .optional-section h3::before {
+            content: "ℹ️";
+            margin-right: 10px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-submit:active {
+            transform: translateY(0);
+        }
+
+        .btn-submit:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .alert {
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: none;
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .alert.success {
+            background: #d4edda;
+            border: 2px solid #c3e6cb;
+            color: #155724;
+        }
+
+        .alert.error {
+            background: #f8d7da;
+            border: 2px solid #f5c6cb;
+            color: #721c24;
+        }
+
+        .alert.show {
+            display: block;
+        }
+
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 0.8s ease infinite;
+            margin-right: 10px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .file-info {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📋 Sistema Integral de Cobranza Digital</h1>
+            <p>Registro de Nuevo Proyecto Municipal</p>
+        </div>
+
+        <div id="alertBox" class="alert"></div>
+
+        <form id="proyectoForm" enctype="multipart/form-data">
+            <!-- Campos principales -->
+            <div class="form-group">
+                <label for="nombre" class="required">Nombre del Proyecto</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej: Proyecto de Cobranza 2025">
+            </div>
+
+            <div class="form-group">
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" name="descripcion" placeholder="Descripción detallada del proyecto..."></textarea>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="rfc">RFC</label>
+                    <input type="text" id="rfc" name="rfc" maxlength="13" placeholder="XAXX010101000" style="text-transform: uppercase;">
+                </div>
+
+                <div class="form-group">
+                    <label for="razon_social">Razón Social</label>
+                    <input type="text" id="razon_social" name="razon_social" placeholder="Nombre legal de la organización">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="director_responsable">Nombre del Director Responsable</label>
+                <input type="text" id="director_responsable" name="director_responsable" placeholder="Nombre completo del director">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="logo_institucional">Logo del Proyecto</label>
+                    <input type="file" id="logo_institucional" name="logo_institucional" accept="image/*">
+                    <div class="file-info">Formatos: JPG, PNG, GIF (máx. 5MB)</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="logo_pie_pagina">Logo de Pie de Página</label>
+                    <input type="file" id="logo_pie_pagina" name="logo_pie_pagina" accept="image/*">
+                    <div class="file-info">Formatos: JPG, PNG, GIF (máx. 5MB)</div>
+                </div>
+            </div>
+
+            <!-- Sección opcional -->
+            <div class="optional-section">
+                <h3>Información Opcional de Ubicación</h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="municipio" class="optional">Municipio</label>
+                        <input type="text" id="municipio" name="municipio" placeholder="Nombre del municipio">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="estado" class="optional">Estado</label>
+                        <input type="text" id="estado" name="estado" placeholder="Nombre del estado">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="codigo_inegi" class="optional">Código INEGI</label>
+                    <input type="text" id="codigo_inegi" name="codigo_inegi" maxlength="20" placeholder="Código de identificación INEGI">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit" id="submitBtn">
+                Crear Proyecto
+            </button>
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('proyectoForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const alertBox = document.getElementById('alertBox');
+
+        function showAlert(message, type) {
+            alertBox.textContent = message;
+            alertBox.className = `alert ${type} show`;
+
+            setTimeout(() => {
+                alertBox.classList.remove('show');
+            }, 5000);
+        }
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // Deshabilitar botón y mostrar loading
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="loading"></span>Creando proyecto...';
+
+            // Preparar datos del formulario
+            const formData = new FormData();
+
+            // Campos de texto
+            const nombre = document.getElementById('nombre').value.trim();
+            const descripcion = document.getElementById('descripcion').value.trim();
+            const rfc = document.getElementById('rfc').value.trim();
+            const razon_social = document.getElementById('razon_social').value.trim();
+            const director_responsable = document.getElementById('director_responsable').value.trim();
+            const municipio = document.getElementById('municipio').value.trim();
+            const estado = document.getElementById('estado').value.trim();
+            const codigo_inegi = document.getElementById('codigo_inegi').value.trim();
+
+            // Crear objeto JSON con los datos
+            const proyectoData = {
+                nombre: nombre,
+                descripcion: descripcion || null,
+                rfc: rfc || null,
+                razon_social: razon_social || null,
+                director_responsable: director_responsable || null,
+                municipio: municipio || null,
+                estado: estado || null,
+                codigo_inegi: codigo_inegi || null
+            };
+
+            try {
+                // Enviar datos
+                const response = await fetch('http://localhost:3000/api/proyectos/', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(proyectoData)
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    showAlert('✅ Proyecto creado exitosamente', 'success');
+                    form.reset();
+
+                    // Mostrar datos del proyecto creado
+                    console.log('Proyecto creado:', data);
+                } else {
+                    const errorMessage = data.detail || 'Error al crear el proyecto';
+                    showAlert(`❌ ${errorMessage}`, 'error');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                showAlert('❌ Error de conexión. Verifica que el servidor esté activo.', 'error');
+            } finally {
+                // Rehabilitar botón
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = 'Crear Proyecto';
+            }
+        });
+
+        // Validación de RFC en tiempo real
+        document.getElementById('rfc').addEventListener('input', function(e) {
+            this.value = this.value.toUpperCase();
+        });
+    </script>
+</body>
+</html>

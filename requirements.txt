@@ -1,0 +1,42 @@
+# Dependencias principales - Sistema Integral de Cobranza Digital
+# Base de datos: MySQL con SQLAlchemy
+
+# Framework web
+fastapi==0.115.5
+uvicorn[standard]==0.34.0
+
+# Base de datos MySQL
+sqlalchemy==2.0.36
+pymysql==1.1.1
+aiomysql==0.2.0
+alembic==1.14.0  # Migraciones de base de datos
+
+# Validación de datos
+pydantic==2.10.3
+pydantic-settings==2.6.1
+email-validator==2.2.0
+
+# Subida de archivos
+python-multipart==0.0.20
+aiofiles==24.1.0
+Pillow==11.0.0  # Procesamiento de imágenes (compatible con Python 3.13)
+
+# Variables de entorno
+python-dotenv==1.0.1
+
+# Seguridad y autenticación
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Utilidades
+python-dateutil==2.9.0
+openpyxl==3.1.5  # Para exportar a Excel
+
+# Generación de PDFs desde HTML
+weasyprint==62.3  # Generador avanzado de PDF desde HTML con CSS
+# Alternativa más ligera: xhtml2pdf==0.2.16
+
+# Testing (opcional)
+pytest==8.3.4
+pytest-asyncio==0.24.0
+httpx==0.28.1

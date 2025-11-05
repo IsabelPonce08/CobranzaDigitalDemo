@@ -1,0 +1,75 @@
+2025-10-16 10:13:01 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:13:01.019008", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:13:01 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:13:01.065218", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:15:30 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:15:30.248382"}
+2025-10-16 10:15:37 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:15:37.711818", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:15:37 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:15:37.753603", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:17:00 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:17:00.976925"}
+2025-10-16 10:17:02 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:17:02.694153", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:17:02 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:17:02.726402", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:21:35 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:21:35.478312"}
+2025-10-16 10:21:48 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:21:48.425816", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:21:48 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:21:48.460334", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:22:05 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:22:05.838073"}
+2025-10-16 10:22:07 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:22:07.024847", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:22:07 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:22:07.057859", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:22:37 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:22:37.254798"}
+2025-10-16 10:22:38 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:22:38.416528", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:22:38 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:22:38.453583", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:23:08 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:23:08.633996"}
+2025-10-16 10:23:09 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:23:09.648405", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:23:09 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:23:09.678448", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:28:08 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:28:08.909974"}
+2025-10-16 10:28:10 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:28:10.627438", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:28:10 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:28:10.657735", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:29:37 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:29:37.690437"}
+2025-10-16 10:29:38 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:29:38.827996", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:29:38 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:29:38.858075", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:30:08 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:30:08.984759"}
+2025-10-16 10:30:10 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:30:10.034505", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:30:10 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:30:10.067641", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 10:31:26 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:31:26.178734"}
+2025-10-16 10:31:27 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-16T16:31:27.140794", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 10:31:27 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-16T16:31:27.169996", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:14:24 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:14:24.272669", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:14:24 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:14:24.525885", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:16:08 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:16:08.260212", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:16:08 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:16:08.301537", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:17:22 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:17:22.982406"}
+2025-10-16 21:17:24 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:17:24.219286", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:17:24 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:17:24.248577", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:17:51 | INFO     | {"event_type": "HEALTH_CHECK", "message": "Status: OK", "timestamp": "2025-10-17T03:17:51.976166", "data": {"version": "2.0.0", "environment": "development", "database": "MySQL"}}
+2025-10-16 21:24:15 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:24:15.127681"}
+2025-10-16 21:24:16 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:24:16.471507", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:24:16 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:24:16.557044", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:24:26 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:24:26.998121"}
+2025-10-16 21:24:32 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:24:32.624038", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:24:32 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:24:32.705508", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:31:39 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:31:39.936941"}
+2025-10-16 21:31:42 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:31:42.141335", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:31:42 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:31:42.250731", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:35:09 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:35:09.789815"}
+2025-10-16 21:35:11 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:35:11.253638", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:35:11 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:35:11.334430", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:39:54 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:39:54.608613"}
+2025-10-16 21:39:56 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:39:56.724677", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:39:57 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:39:57.201236", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 21:42:31 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:42:31.693370"}
+2025-10-16 21:42:34 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T03:42:34.233583", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 21:42:34 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T03:42:34.326159", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 22:40:22 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T04:40:22.316154"}
+2025-10-16 22:40:24 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T04:40:24.008923", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 22:40:24 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T04:40:24.099294", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 22:50:05 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T04:50:05.741750"}
+2025-10-16 22:50:15 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T04:50:15.185358", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 22:50:15 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T04:50:15.418118", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 23:15:25 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T05:15:25.074616"}
+2025-10-16 23:15:26 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T05:15:26.860161", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 23:15:26 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T05:15:26.984242", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 23:25:25 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T05:25:25.534266"}
+2025-10-16 23:25:28 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T05:25:28.097066", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 23:25:28 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T05:25:28.181735", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 23:28:11 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T05:28:11.235243", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 23:28:11 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T05:28:11.313755", "data": {"host": "localhost", "database": "cobranza_digital"}}
+2025-10-16 23:32:00 | INFO     | {"event_type": "SHUTDOWN", "message": "Cerrando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T05:32:00.937575"}
+2025-10-16 23:32:09 | INFO     | {"event_type": "STARTUP", "message": "Iniciando Sistema Integral de Cobranza Digital", "timestamp": "2025-10-17T05:32:09.356918", "data": {"version": "2.0.0", "environment": "development"}}
+2025-10-16 23:32:09 | INFO     | {"event_type": "DATABASE", "message": "Conexión exitosa a MySQL", "timestamp": "2025-10-17T05:32:09.428928", "data": {"host": "localhost", "database": "cobranza_digital"}}

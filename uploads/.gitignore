@@ -1,0 +1,6 @@
+# Ignorar todos los archivos en uploads
+*
+# Excepto este archivo y .gitkeep
+!.gitignore
+!.gitkeep
+!*/.gitkeep
